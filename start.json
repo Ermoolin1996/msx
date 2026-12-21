@@ -1,0 +1,9 @@
+{
+  "name": "Мой медиацентр",
+  "version": "1.0.0",
+  "parameter": "menu:{PREFIX}{SERVER}/data/menu.json",
+  "launcher": {
+    "icon": "msx-white-soft:tv",
+    "color": "msx-black-soft"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "headline": "Мой медиацентр",
+  "style": "flat-separator",
+  "transparent": 2,
+  "menu": [
+    {
+      "type": "separator",
+      "label": "Видео"
+    },
+    {
+      "icon": "msx-white-soft:movie",
+      "label": "Фильм 1",
+      "action": "player:video:https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_h264.mov",
+      "preview": {
+        "images": [
+          {
+            "type": "poster",
+            "url": "https://image.tmdb.org/t/p/w500/q6yzq4jz8gTGgHmKEmwkcQZzkFk.jpg",
+            "align": "center"
+          }
+        ],
+        "headline": "Фильм 1",
+        "text": "Короткометражный мультфильм (пример открытого видеофайла)"
+      }
+    },
+    {
+      "icon": "msx-white-soft:movie",
+      "label": "Фильм 2",
+      "action": "player:video:https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4"
+    },
+    {
+      "type": "separator",
+      "label": "Музыка"
+    },
+    {
+      "icon": "msx-white-soft:music-note",
+      "label": "Радио (поток)",
+      "action": "player:audio:https://icecast.radiofrance.fr/fip-midfi.mp3"
+    },
+    {
+      "type": "separator",
+      "label": "Фото и ссылки"
+    },
+    {
+      "icon": "msx-white-soft:image",
+      "label": "Слайд-шоу",
+      "action": "player:image:https://picsum.photos/1920/1080?random=1"
+    },
+    {
+      "icon": "msx-white-soft:web-asset",
+      "label": "Открыть сайт",
+      "action": "panel:iframe:https://yandex.ru"
+    },
+    {
+      "type": "separator"
+    },
+    {
+      "icon": "msx-white-soft:info",
+      "label": "О приложении",
+      "data": {
+        "pages": [
+          {
+            "items": [
+              {
+                "layout": "0,0,12,4",
+                "color": "msx-glass",
+                "headline": "Мой медиацентр",
+                "text": "Пример собственного JSON для Media Station X. Замените ссылки на свои файлы или потоки."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
